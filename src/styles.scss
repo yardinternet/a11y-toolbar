@@ -254,7 +254,7 @@ $a11y-toolbar-breakpoint: 768px; // CSS var() cannot currently be used in media 
 		margin-bottom: 0;
 
 		.#{$a11y-toolbar}__icon {
-			font-family: 'Font Awesome 6 Pro';
+			font-family: var( --fa-family-classic, 'Font Awesome 6 Pro' );
 			font-weight: 300;
 		}
 
